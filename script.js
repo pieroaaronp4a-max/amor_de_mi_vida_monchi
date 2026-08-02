@@ -20,7 +20,7 @@ const title = document.getElementById("typingTitle");
    TÍTULO
 ========================================== */
 
-const fullTitle = "Mac × Mac";
+const fullTitle = "MONSERRATH💜🐢";
 
 title.textContent = "";
 
